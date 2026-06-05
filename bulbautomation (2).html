@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <style>
+  /* এই কোডটি পুরো পেজটিকে স্ক্রিনের মাঝখানে নিয়ে আসবে */
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; /* পুরো স্ক্রিনের উচ্চতা নিবে */
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9; /* হালকা সুন্দর ব্যাকগ্রাউন্ড */
+  }
+</style>
+</head>
+<body>
+
+<h2>What Can JavaScript Do?</h2>
+
+<p>JavaScript can change HTML attribute values.</p>
+
+<p>In this case JavaScript changes the value of the src (source) attribute of an image.</p>
+
+<button onclick="document.getElementById('myImage').src='bulb on.png'">Turn on the light</button>
+
+<img id="myImage" src="bulb off.png" style="width:100px">
+
+<button onclick="document.getElementById('myImage').src='bulb off.png'">Turn off the light</button>
+
+</body>
+</html>
